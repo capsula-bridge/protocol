@@ -1,0 +1,140 @@
+{
+  "GET /device/settings/v1/D/general": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 43,
+        "name": "Кухня",
+        "timezone": "Europe/London",
+        "coordinates": [
+          -0.12,
+          51.5
+        ],
+        "master_volume": 35,
+        "alarm_volume": 40,
+        "keyword_sound": false,
+        "clock_enabled": true,
+        "clock_brightness": -1,
+        "clock_night_brightness": 5,
+        "reminder_sync": true,
+        "bt_handsfree": false,
+        "upnp_discovery": false,
+        "skillserver_type": "default",
+        "fw_label": "stable",
+        "is_blocked": false,
+        "demomode_enabled_at": null,
+        "blackbox_depth": 30
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/alarms": {
+    "result": []
+  },
+  "GET /device/settings/v1/D/alarm_music": {
+    "result": []
+  },
+  "GET /device/settings/v1/D/night_mode": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 44,
+        "enabled": true,
+        "scheduled": true,
+        "start_at": 79200,
+        "stop_at": 25200
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/vk_calls": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 1,
+        "enabled": false,
+        "available": false,
+        "ring_volume": 40,
+        "speech_volume": 35
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/night_light": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 45,
+        "enabled": false,
+        "color": "#331300",
+        "mode": "static",
+        "speed": 50
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/safe_mode": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 1,
+        "enabled": false
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/content_privacy": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 7,
+        "vk_messages": true,
+        "vk_messages_notifications": false
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/spotify": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 1,
+        "enabled": false
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/stereo": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 1,
+        "enabled": false
+      }
+    ]
+  },
+  "GET /device/settings/v1/D/telegram": {
+    "result": [
+      {
+        "id": "D",
+        "revision": 1,
+        "telegram_auth": false,
+        "telegram_username": "",
+        "telegram_phone": ""
+      }
+    ]
+  },
+  "GET /global_settings": {
+    "result": {
+      "vk_domain": "vk.example"
+    }
+  },
+  "GET /account/vk/info": {
+    "result": {
+      "user_id": 1,
+      "access_token": "demo"
+    }
+  },
+  "POST /device/toggles": {
+    "result": {
+      "revision": 42,
+      "config": {
+        "grpc_mainflow": false,
+        "grpc_flowmode": false
+      }
+    }
+  }
+}

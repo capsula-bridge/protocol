@@ -1,0 +1,8 @@
+syntax = "proto3";
+package vk.voice.grpc.front.v1.model.client;
+
+option go_package = "pkg/protogen/vk/voice/grpc/front/v1/model/client;clientpb";
+
+message ClientCapabilities {
+  bytes json = 1;
+}

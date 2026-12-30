@@ -1,0 +1,18 @@
+syntax = "proto3";
+package vk.voice.grpc.front.v1.service;
+
+import "vk/voice/grpc/front/v1/api/client_probe/auth_ready.proto";
+import "vk/voice/grpc/front/v1/api/phrase/speech.proto";
+import "vk/voice/grpc/front/v1/api/phrase/result.proto";
+
+service ClientProbe {
+  rpc AuthReady(.vk.voice.grpc.front.v1.api.client_probe.AuthReadyRequest)
+      returns (.vk.voice.grpc.front.v1.api.client_probe.AuthReadyResponse);
+}
+
+service Phrase {
+  rpc Speech(stream .vk.voice.grpc.front.v1.api.phrase.SpeechRequest)
+      returns (stream .vk.voice.grpc.front.v1.api.phrase.SpeechResponse);
+  rpc GetResult(.vk.voice.grpc.front.v1.api.phrase.GetResultRequest)
+      returns (stream .vk.voice.grpc.front.v1.api.phrase.GetResultResponse);
+}
